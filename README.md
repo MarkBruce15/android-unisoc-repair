@@ -4,7 +4,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyPI](https://img.shields.io/pypi/v/unisoc-repair.svg)](https://pypi.org/project/unisoc-repair/)
 
-A Python toolkit for repairing dead Unisoc/Spreadtrum Android devices. Reverse engineered from AndroidUtility.exe's Unisoc tab functionality.
+A Python toolkit for repairing dead Unisoc/Spreadtrum Android devices.
 
 ## Features
 
@@ -229,8 +229,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Acknowledgments
 
-- Reverse engineered from **AndroidUtility.exe** (Unisoc tab)
-- Thanks to the Android modding community
 - Based on publicly documented SPRD/Unisoc protocols
 
 ## Links
