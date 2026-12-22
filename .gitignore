@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Exploit binaries (large files, not committed)
+exploits/**/*.bin
+exploits/**/*.img
+exploits/**/*.elf
+exploits/**/*.hex
+firmware/**/*.bin
+firmware/**/*.img
+firmware/**/*.pac
+firmware/**/*.tar
+firmware/**/*.tar.gz
+
+# Test output
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Local configuration
+.local.ini
+*.local.yaml
